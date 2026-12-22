@@ -151,8 +151,12 @@ if __name__ == "__main__":
         font_size=FONT_SIZE,
         line_h=LINE_H,
         char_w=CHAR_W,
-        dur=0.05,
-        stagger=0.036,
+        dur=0.14,
+        stagger=0.055,
+        hold=2.8,
+        wipe_dur=0.12,
+        wipe_stagger=0.032,
+        pause_blank=0.35,
     )
     out = ROOT / "orbit-core.svg"
     changed = not out.exists() or out.read_text(encoding="utf-8") != svg
