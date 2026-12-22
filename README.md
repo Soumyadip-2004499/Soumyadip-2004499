@@ -2,12 +2,17 @@
 
 ![Soumyadip Chattopadhyay — 3D Orbital AI Core](hero-banner.svg)
 
-<br/>
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-soumyadip--chattopadhyay.vercel.app-ff3333?style=for-the-badge&logo=vercel&logoColor=white)](https://soumyadip-chattopadhyay.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Soumyadip_Chattopadhyay-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/soumyadip-chattopadhyay-338343330/)
-[![IEEE Xplore](https://img.shields.io/badge/IEEE_Xplore-Author_Profile-00629B?style=for-the-badge&logo=ieee&logoColor=white)](https://ieeexplore.ieee.org/author/757644752453411)
-[![Email](https://img.shields.io/badge/Email-soumyadipchattopadyay1268@gmail.com-161b22?style=for-the-badge&logo=gmail&logoColor=ff3333)](mailto:soumyadipchattopadyay1268@gmail.com)
+<p align="center">
+  <a href="https://soumyadip-chattopadhyay.vercel.app/"><b>Portfolio</b> <sup>↗</sup></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/soumyadip-chattopadhyay-338343330/"><b>LinkedIn</b> <sup>↗</sup></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://ieeexplore.ieee.org/author/757644752453411"><b>IEEE Xplore</b> <sup>↗</sup></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://www.scopus.com/pages/authors/60765542700"><b>Scopus</b> <sup>↗</sup></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="mailto:soumyadipchattopadyay1268@gmail.com"><b>soumyadipchattopadyay1268@gmail.com</b></a>
+</p>
 
 </div>
 
