@@ -23,7 +23,7 @@ from PIL import ImageFont
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 
-KICKER = "SRM IST · B.TECH CSE '27 · CGPA 8.87"
+KICKER = "SRM IST · B.TECH CSE '27"
 LOC_TAG = "CHENNAI, IN // 2026"
 LINE1 = "SOUMYADIP"
 LINE2 = "CHATTOPADHYAY"
