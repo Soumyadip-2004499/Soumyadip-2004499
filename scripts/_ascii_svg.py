@@ -1,0 +1,107 @@
+"""
+Shared renderer: ASCII text -> animated SVG with a row-by-row typing reveal.
+
+Pure SMIL animation, no <script> -- GitHub sanitizes JavaScript inside
+README-embedded SVGs, so SMIL keeps animations alive directly on the profile.
+"""
+
+
+def escape(s: str) -> str:
+    return s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+
+
+def render_svg(
+    ascii_art: str,
+    *,
+    width: int = 310,
+    height: int = 220,
+    accent_rows: list[str] | None = None,
+    color: str = "#8b949e",
+    accent_color: str = "#ff3b3b",
+    cursor_color: str = "#ff3b3b",
+    bg: str = "#0d1117",
+    border: str = "#21262d",
+    label: str | None = None,
+    font_size: float = 6.6,
+    line_h: float = 7.4,
+    char_w: float = 4.0,
+    dur: float = 0.055,
+    stagger: float = 0.042,
+) -> str:
+    """
+    ascii_art:    newline-joined monospace grid (base/ring layer).
+    accent_rows:  optional parallel list of rows containing only highlighted
+                  chars (core / orbiting nodes) rendered in accent_color.
+    """
+    lines = ascii_art.split("\n")
+    content_w = max((len(l) for l in lines), default=0) * char_w
+    content_h = len(lines) * line_h
+    left_pad = (width - content_w) / 2.0
+    top_pad = (height - content_h) / 2.0 + line_h * 0.78 + (6.0 if label else 0.0)
+
+    body: list[str] = []
+    for i, row in enumerate(lines):
+        y = top_pad + i * line_h
+        row_w = len(row) * char_w
+        begin = 0.08 + i * stagger
+        clip_id = f"oc{i}"
+        accent_el = ""
+        if accent_rows and i < len(accent_rows) and accent_rows[i].strip():
+            accent_el = (
+                f'<text xml:space="preserve" x="{left_pad:.1f}" y="{y:.1f}" '
+                f'class="core" font-size="{font_size:.2f}" textLength="{row_w:.1f}" '
+                f'lengthAdjust="spacingAndGlyphs">{escape(accent_rows[i].ljust(len(row)))}</text>'
+            )
+        body.append(
+            f'<clipPath id="{clip_id}"><rect x="{left_pad:.1f}" y="{y - line_h + 1.4:.1f}" '
+            f'height="{line_h + 0.6:.1f}" width="{row_w:.1f}">'
+            f'<animate attributeName="width" from="0" to="{row_w:.1f}" '
+            f'begin="{begin:.3f}s" dur="{dur:.3f}s" fill="freeze"/></rect></clipPath>'
+            f'<g clip-path="url(#{clip_id})">'
+            f'<text xml:space="preserve" x="{left_pad:.1f}" y="{y:.1f}" '
+            f'class="ring" font-size="{font_size:.2f}" textLength="{row_w:.1f}" '
+            f'lengthAdjust="spacingAndGlyphs">{escape(row)}</text>'
+            f'{accent_el}'
+            f'</g>'
+            f'<rect y="{y - line_h + 1.6:.1f}" width="{char_w:.1f}" height="{line_h:.1f}" '
+            f'class="cursor" opacity="0">'
+            f'<animate attributeName="x" from="{left_pad:.1f}" to="{left_pad + row_w:.1f}" '
+            f'begin="{begin:.3f}s" dur="{dur:.3f}s" fill="freeze"/>'
+            f'<set attributeName="opacity" to="0.85" begin="{begin:.3f}s"/>'
+            f'<set attributeName="opacity" to="0" begin="{begin + dur:.3f}s"/>'
+            f'</rect>'
+        )
+
+    header_svg = ""
+    if label:
+        header_svg = (
+            f'<circle cx="16" cy="18" r="2.6" fill="{accent_color}">'
+            f'<animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>'
+            f'</circle>'
+            f'<text x="25" y="21" class="lbl">{escape(label)}</text>'
+        )
+
+    return f"""<svg width="{width}" height="{height}" viewBox="0 0 {width} {height}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="3D Orbital AI Core ASCII art">
+  <defs>
+    <radialGradient id="orbitGlow" cx="50%" cy="54%" r="42%">
+      <stop offset="0%" stop-color="#ff3333" stop-opacity="0.14"/>
+      <stop offset="60%" stop-color="#ff3333" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="redGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="1.4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <style>
+    .ring {{ font-family: 'IBM Plex Mono', 'JetBrains Mono', 'SF Mono', Consolas, Menlo, monospace; fill: {color}; }}
+    .core {{ font-family: 'IBM Plex Mono', 'JetBrains Mono', 'SF Mono', Consolas, Menlo, monospace; fill: {accent_color}; filter: url(#redGlow); }}
+    .cursor {{ fill: {cursor_color}; }}
+    .lbl {{ font: 500 9.5px 'IBM Plex Mono', 'JetBrains Mono', 'SF Mono', Consolas, Menlo, monospace; fill: #6e7681; letter-spacing: 1.4px; }}
+  </style>
+  <rect x="0.5" y="0.5" width="{width - 1}" height="{height - 1}" rx="8" fill="{bg}" stroke="{border}" stroke-width="1"/>
+  <rect x="1" y="1" width="{width - 2}" height="{height - 2}" rx="7.5" fill="url(#orbitGlow)"/>
+  {header_svg}
+  {''.join(body)}
+</svg>
+"""
