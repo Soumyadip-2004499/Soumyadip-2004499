@@ -25,7 +25,7 @@
 ## Recent activity
 
 <!-- recent-activity:start -->
-- **[BiteLoop](https://github.com/Soumyadip-2004499/BiteLoop)** — BiteLoop (Swiggy Squad) — Campus group food-ordering, budget-splitting & hostel curfew delivery prototype with Swiggy MCP integration for SRM Kattankulathur  <sub>5 days ago</sub>
+- **[BiteLoop](https://github.com/Soumyadip-2004499/BiteLoop)** — BiteLoop (Swiggy Squad) — Campus group food-ordering, budget-splitting & hostel curfew delivery prototype with Swiggy MCP integration for SRM Kattankulathur  <sub>6 days ago</sub>
 - **[Pennywise](https://github.com/Soumyadip-2004499/Pennywise)** — Personal finance & expense intelligence dashboard with cashflow analytics and automated insights.  <sub>2 weeks ago</sub>
 - **[NextLearning](https://github.com/Soumyadip-2004499/NextLearning)** — NextLearning is an AI-powered career navigation and vocational learning platform for students in India. Features an interactive AI Voice HUD for dynamic course counseling tailored to Class 10/12 marks & interests, career matching across 30+ pathways, facilitator training modules, and curated DIKSHA, SWAYAM, and PM Surya Ghar skilling opportunities.  <sub>Oct 2026</sub>
 - **[Machine-learning-framework-yield-prediction](https://github.com/Soumyadip-2004499/Machine-learning-framework-yield-prediction)** — Machine Learning Framework for Yield Prediction Using Soil Health and Climate Data using Fine-Tuned XGBoost.  <sub>Oct 2026</sub>
