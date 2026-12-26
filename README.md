@@ -25,11 +25,11 @@
 ## Recent activity
 
 <!-- recent-activity:start -->
+- **[Pennywise-Mobile](https://github.com/Soumyadip-2004499/Pennywise-Mobile)** — PennyWise Mobile — A Flutter Android personal finance & expense tracker featuring a Liquid Glass UI, persistent multi-user login, smart spending insights, monthly budget guardrails, interactive analytics charts, CSV/JSON exports, and offline-first Supabase sync.  <sub>today</sub>
+- **[soumyadip-portfolio-v2](https://github.com/Soumyadip-2004499/soumyadip-portfolio-v2)** — Retro CRT & analog turntable portfolio built with React 19, Vite, TypeScript, Tailwind CSS v4 & Framer Motion — featuring a button-to-screen radial dark/light theme ripple, curved VHS project arc (12 builds), interactive 3D certification & IEEE research globe, Command Palette, and 15-track vinyl player with Web Audio Lo-Fi synth fallback.  <sub>today</sub>
 - **[BiteLoop](https://github.com/Soumyadip-2004499/BiteLoop)** — BiteLoop (Swiggy Squad) — Campus group food-ordering, budget-splitting & hostel curfew delivery prototype with Swiggy MCP integration for SRM Kattankulathur  <sub>1 week ago</sub>
-- **[Pennywise](https://github.com/Soumyadip-2004499/Pennywise)** — Personal finance & expense intelligence dashboard with cashflow analytics and automated insights.  <sub>2 weeks ago</sub>
+- **[Pennywise](https://github.com/Soumyadip-2004499/Pennywise)** — Personal finance & expense intelligence dashboard with cashflow analytics and automated insights.  <sub>3 weeks ago</sub>
 - **[NextLearning](https://github.com/Soumyadip-2004499/NextLearning)** — NextLearning is an AI-powered career navigation and vocational learning platform for students in India. Features an interactive AI Voice HUD for dynamic course counseling tailored to Class 10/12 marks & interests, career matching across 30+ pathways, facilitator training modules, and curated DIKSHA, SWAYAM, and PM Surya Ghar skilling opportunities.  <sub>Oct 2026</sub>
-- **[Machine-learning-framework-yield-prediction](https://github.com/Soumyadip-2004499/Machine-learning-framework-yield-prediction)** — Machine Learning Framework for Yield Prediction Using Soil Health and Climate Data using Fine-Tuned XGBoost.  <sub>Oct 2026</sub>
-- **[The-Untouchable-Lamp](https://github.com/Soumyadip-2004499/The-Untouchable-Lamp)** — Zero-dependency HTML5 Canvas physics & procedural Web Audio interactive lamp toy.  <sub>Oct 2026</sub>
 <!-- recent-activity:end -->
 
 ## What I've shipped
