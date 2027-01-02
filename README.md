@@ -25,11 +25,11 @@
 ## Recent activity
 
 <!-- recent-activity:start -->
+- **[Cadence-Mobile](https://github.com/Soumyadip-2004499/Cadence-Mobile)** — Standalone Flutter Android music streaming app for Cadence with ColorOS 17–inspired 120Hz spring animations and frosted glass, permanent Google Drive audio sync, pure-Dart ID3/MP4 cover art parsing, auto-synced LRCLIB lyrics, Braun-style spinning vinyl turntable, spectrum visualizer, sleep timer, and a 5-band hardware equalizer with 18 presets.  <sub>today</sub>
 - **[Cadence](https://github.com/Soumyadip-2004499/Cadence)** — Desktop music streaming app powered by Google Drive, with synced lyrics, 5-band EQ, vinyl mode, and smooth radial theme transitions.  <sub>today</sub>
-- **[Pennywise-Mobile](https://github.com/Soumyadip-2004499/Pennywise-Mobile)** — PennyWise Mobile — A Flutter Android personal finance & expense tracker featuring a Liquid Glass UI, persistent multi-user login, smart spending insights, monthly budget guardrails, interactive analytics charts, CSV/JSON exports, and offline-first Supabase sync.  <sub>3 days ago</sub>
-- **[Product-Review-Sentiment](https://github.com/Soumyadip-2004499/Product-Review-Sentiment)** — Product review sentiment analysis using NLP, LSTM, TF-IDF + Logistic Regression, and zero-shot DeBERTa-v3 NLI — with a review length study, adversarial benchmarks, and a React + FastAPI web app.  <sub>4 days ago</sub>
-- **[Pennywise](https://github.com/Soumyadip-2004499/Pennywise)** — Personal finance & expense intelligence dashboard with cashflow analytics and automated insights.  <sub>5 days ago</sub>
-- **[Mediscope-AI](https://github.com/Soumyadip-2004499/Mediscope-AI)** — Explainable AI multi-disease risk assessment workbench (Diabetes, Anemia, Thyroid, and experimental Prostate morphometry) with calibrated ML models, fold-averaged SHAP explanations, an interactive What-If simulator, FastAPI backend, and Next.js 16 frontend. Educational research prototype.  <sub>5 days ago</sub>
+- **[Pennywise-Mobile](https://github.com/Soumyadip-2004499/Pennywise-Mobile)** — PennyWise Mobile — A Flutter Android personal finance & expense tracker featuring a Liquid Glass UI, persistent multi-user login, smart spending insights, monthly budget guardrails, interactive analytics charts, CSV/JSON exports, and offline-first Supabase sync.  <sub>4 days ago</sub>
+- **[Product-Review-Sentiment](https://github.com/Soumyadip-2004499/Product-Review-Sentiment)** — Product review sentiment analysis using NLP, LSTM, TF-IDF + Logistic Regression, and zero-shot DeBERTa-v3 NLI — with a review length study, adversarial benchmarks, and a React + FastAPI web app.  <sub>5 days ago</sub>
+- **[Pennywise](https://github.com/Soumyadip-2004499/Pennywise)** — Personal finance & expense intelligence dashboard with cashflow analytics and automated insights.  <sub>6 days ago</sub>
 <!-- recent-activity:end -->
 
 ## What I've shipped
